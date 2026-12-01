@@ -122,3 +122,12 @@
       "AI/ML",
       "Workshop"
   ]
+
+  // Categories for photos in the Photography page gallery.
+  // To add or rename one, edit this list; it feeds both the Studio dropdown and the page filters.
+  export const galleryCategories = [
+    { title: "Nature", value: "nature" },
+    { title: "Portraits", value: "portraits" },
+    { title: "Events", value: "events" },
+    { title: "Cemeteries", value: "cemeteries" },
+  ]

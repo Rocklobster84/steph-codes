@@ -105,6 +105,7 @@ export const GALLERY_QUERY = `*[_type == "gallery"][0]{
       }
     },
     alt,
-    caption
+    caption,
+    category
   }
 }`

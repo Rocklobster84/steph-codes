@@ -122,6 +122,31 @@
                 },
                 "optional": true
               },
+              "category": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "nature"
+                    },
+                    {
+                      "type": "string",
+                      "value": "portraits"
+                    },
+                    {
+                      "type": "string",
+                      "value": "events"
+                    },
+                    {
+                      "type": "string",
+                      "value": "cemeteries"
+                    }
+                  ]
+                },
+                "optional": true
+              },
               "_type": {
                 "type": "objectAttribute",
                 "value": {
