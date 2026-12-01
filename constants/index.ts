@@ -130,5 +130,6 @@
     { title: "Portraits", value: "portraits" },
     { title: "Events", value: "events" },
     { title: "Music", value: "music" },
+    { title: "Pets", value: "pets" },
     { title: "Cemeteries", value: "cemeteries" },
   ]
