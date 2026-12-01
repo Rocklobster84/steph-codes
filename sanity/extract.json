@@ -157,6 +157,10 @@
                     },
                     {
                       "type": "string",
+                      "value": "cars"
+                    },
+                    {
+                      "type": "string",
                       "value": "misc"
                     }
                   ]

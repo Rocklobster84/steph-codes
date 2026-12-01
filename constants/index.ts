@@ -133,5 +133,6 @@
     { title: "Pets", value: "pets" },
     { title: "Cemeteries", value: "cemeteries" },
     { title: "Travel", value: "travel" },
+    { title: "Cars", value: "cars" },
     { title: "Misc", value: "misc" },
   ]
