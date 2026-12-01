@@ -153,6 +153,10 @@
                     },
                     {
                       "type": "string",
+                      "value": "travel"
+                    },
+                    {
+                      "type": "string",
                       "value": "misc"
                     }
                   ]
