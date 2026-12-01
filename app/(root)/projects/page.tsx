@@ -1,5 +1,4 @@
-import Projects from '@/components/Projects'
-import { MyWorkType } from '@/components/MyWork';
+import ProjectCard, { MyWorkType } from '@/components/ProjectCard';
 import { PROJECTS_PAGE_QUERY } from "@/sanity/lib/queries";
 import { sanityFetch } from "@/sanity/lib/live";
 import CategoryBar from "@/components/CategoryBar";
@@ -9,7 +8,7 @@ export default async function Page() {
 
   return (
     <>
-      <section className="bg-accent-light !min-h-[230px] w-full py-10">
+      <section className="bg-accent !min-h-[230px] w-full py-10">
         <p className="tag text-center mx-auto w-40">Projects</p>
           <div className="flex justify-center">
             <h1 className="heading mx-auto">My Work</h1>
@@ -18,10 +17,10 @@ export default async function Page() {
       </section>
   
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center max-w-3/4 sm:max-w-3/4 md:max-w-3/4 lg:max-w-2/3 mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center w-full max-w-5xl px-6 mx-auto">
         {projectPosts?.length > 0 ? (
           projectPosts.map(( projectPost: MyWorkType ) => (
-            <Projects key={projectPost?._id} projectPost={projectPost} />
+            <ProjectCard key={projectPost?._id} projectPost={projectPost} />
           ))
         ) : (
           <p className="no-results">No projects found</p>

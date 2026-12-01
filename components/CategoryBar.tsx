@@ -18,7 +18,7 @@ export default function CategoryBar({ categories }: { categories: string[] }) {
 
   return (
     <>
-    <div className="flex mx-auto max-w-3/4 sm:max-w-3/4 md:max-w-3/4 lg:max-w-2/3 mt-10 mb-6">
+    <div className="flex mx-auto w-full max-w-5xl px-6 mt-10 mb-6">
       <div className="w-full max-w-md">
         <Field>
           <Label className="text-sm/6 font-medium text-white">Select a Category</Label>

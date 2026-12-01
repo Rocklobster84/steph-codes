@@ -20,7 +20,7 @@ const Intro = () => {
 
   return (
     <>
-      <section className="bg-accent-light !min-h-[230px] w-full py-10">
+      <section className="bg-accent !min-h-[230px] w-full py-10">
         <p className="tag text-center mx-auto w-40">Photography</p>
           <div className="flex justify-center">
             <h1 className="heading mx-auto">Sometimes I take photos</h1>
@@ -28,7 +28,7 @@ const Intro = () => {
         <p className="sub-heading text-center mx-auto !max-w-5xl">Photography’s been a passion of mine forever. Besides shooting events and portraits, I love getting out in nature to see what I can capture. I’m also really into photographing old cemeteries—there’s so much history behind each monument, and I want to document as many hidden gems as I can.</p>
       </section>
 
-      <div className="max-w-3/4 sm:max-w-3/4 md:max-w-3/4 lg:max-w-2/3 mx-auto pt-10 pb-10">
+      <div className="w-full max-w-5xl px-6 mx-auto pt-10 pb-10">
         <p>According to my mom, I started asking to take photos when I was either 3 or 4. <i>My</i> earliest memory was of my mom trusting me with her Polaroid OneStep. I was 5 years old and managed to prove that I was capable on keeping my subject in frame. From that day forward I became the friend that could be relied on to take pictures of every event.</p>
 
         <div className="grid grid-cols-3 gap-4 pt-4">

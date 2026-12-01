@@ -33,7 +33,7 @@ export default function Navbar() {
             <CustomButton
               title="Contact"
               btnType="button"
-              containerStyles="text-white rounded-sm bg-neutral-500 min-w-[130px]"
+              containerStyles="text-black font-medium rounded-sm bg-accent hover:bg-accent-light transition-colors min-w-[130px]"
             />
           </Link>
           </div>

@@ -26,7 +26,7 @@ export const NavigationSection = () => {
         <CustomButton
               title="Contact"
               btnType="button"
-              containerStyles="text-white rounded-sm bg-neutral-500 min-w-[130px] py-3"
+              containerStyles="text-black font-medium rounded-sm bg-accent hover:bg-accent-light transition-colors min-w-[130px] py-3"
         />
       </Link>
     </nav>
