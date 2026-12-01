@@ -22,9 +22,9 @@ export const NavigationSection = () => {
       <Link href="/photography">
         <span className="px-5">Photography</span>
       </Link>
-      <Link href="/#hire-me">
+      <Link href="/#contact">
         <CustomButton
-              title="Hire Me"
+              title="Contact"
               btnType="button"
               containerStyles="text-white rounded-sm bg-neutral-500 min-w-[130px] py-3"
         />

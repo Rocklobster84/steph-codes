@@ -29,9 +29,9 @@ export default function Navbar() {
           <Link href="/photography">
             <span className="px-5">Photography</span>
           </Link>
-          <Link href="/#hire-me">
+          <Link href="/#contact">
             <CustomButton
-              title="Hire Me"
+              title="Contact"
               btnType="button"
               containerStyles="text-white rounded-sm bg-neutral-500 min-w-[130px]"
             />
@@ -56,8 +56,8 @@ export default function Navbar() {
           <Link href="/photography">
             <span className="px-5">Photography</span>
           </Link>
-          <Link href="/#hire-me">
-            <span className="px-5 text-lg text-white-600 block">Hire Me</span>
+          <Link href="/#contact">
+            <span className="px-5 text-lg text-white-600 block">Contact</span>
           </Link>
         </div>
       </nav>
