@@ -129,5 +129,6 @@
     { title: "Nature", value: "nature" },
     { title: "Portraits", value: "portraits" },
     { title: "Events", value: "events" },
+    { title: "Music", value: "music" },
     { title: "Cemeteries", value: "cemeteries" },
   ]

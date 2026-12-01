@@ -141,6 +141,10 @@
                     },
                     {
                       "type": "string",
+                      "value": "music"
+                    },
+                    {
+                      "type": "string",
                       "value": "cemeteries"
                     }
                   ]

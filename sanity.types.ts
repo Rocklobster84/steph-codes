@@ -33,7 +33,7 @@ export type Gallery = {
     crop?: SanityImageCrop;
     alt?: string;
     caption?: string;
-    category?: "nature" | "portraits" | "events" | "cemeteries";
+    category?: "nature" | "portraits" | "events" | "music" | "cemeteries";
     _type: "image";
     _key: string;
   }>;
