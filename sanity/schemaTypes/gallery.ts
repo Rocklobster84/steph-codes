@@ -1,5 +1,6 @@
 // schemas/gallery.ts
 import { defineField, defineType } from 'sanity';
+import { galleryCategories } from '../../constants';
 
 export const gallery = defineType({
   name: 'gallery',
@@ -38,6 +39,16 @@ export const gallery = defineType({
               name: 'caption',
               title: 'Caption',
               type: 'string',
+            }),
+            defineField({
+              name: 'category',
+              title: 'Category',
+              type: 'string',
+              description: 'Used to filter the gallery on the Photography page.',
+              options: {
+                list: galleryCategories,
+                layout: 'dropdown',
+              },
             }),
           ],
         },

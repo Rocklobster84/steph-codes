@@ -10,6 +10,7 @@ import Zoom from "yet-another-react-lightbox/plugins/zoom";
 import "yet-another-react-lightbox/styles.css";
 import "yet-another-react-lightbox/plugins/captions.css";
 import "yet-another-react-lightbox/plugins/counter.css";
+import { galleryCategories } from "@/constants";
 
 export type GalleryImage = {
   asset: {
@@ -24,7 +25,10 @@ export type GalleryImage = {
   };
   alt?: string;
   caption?: string;
+  category?: string;
 };
+
+const ALL = "all";
 
 const breakpointColumns = {
   default: 3,
@@ -34,6 +38,7 @@ const breakpointColumns = {
 
 export default function PhotoGallery({ images }: { images: GalleryImage[] }) {
   const [index, setIndex] = useState(-1);
+  const [category, setCategory] = useState(ALL);
 
   if (images.length === 0) {
     return (
@@ -43,7 +48,20 @@ export default function PhotoGallery({ images }: { images: GalleryImage[] }) {
     );
   }
 
-  const slides = images.map((image) => ({
+  // Only offer categories that have at least one photo.
+  const filters = galleryCategories
+    .map((c) => ({ ...c, count: images.filter((image) => image.category === c.value).length }))
+    .filter((c) => c.count > 0);
+
+  const visibleImages =
+    category === ALL ? images : images.filter((image) => image.category === category);
+
+  const selectCategory = (value: string) => {
+    setIndex(-1);
+    setCategory(value);
+  };
+
+  const slides = visibleImages.map((image) => ({
     src: image.asset.url,
     alt: image.alt,
     width: image.asset.metadata.dimensions.width,
@@ -53,12 +71,33 @@ export default function PhotoGallery({ images }: { images: GalleryImage[] }) {
 
   return (
     <div className="w-full max-w-5xl mx-auto px-6 pb-16">
+      {filters.length > 0 && (
+        <div role="group" aria-label="Filter photos by category" className="mb-6 flex flex-wrap gap-2">
+          {[{ title: "All", value: ALL, count: images.length }, ...filters].map((filter) => {
+            const active = category === filter.value;
+            return (
+              <button
+                key={filter.value}
+                type="button"
+                aria-pressed={active}
+                onClick={() => selectCategory(filter.value)}
+                className={`rounded-full px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+                  active ? "bg-accent text-black" : "bg-neutral-800 text-white hover:bg-neutral-700"
+                }`}
+              >
+                {filter.title} <span className="opacity-70">({filter.count})</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       <Masonry
         breakpointCols={breakpointColumns}
         className="flex w-auto gap-4"
         columnClassName="space-y-4"
       >
-        {images.map((image, i) => (
+        {visibleImages.map((image, i) => (
           <button
             key={image.asset.url}
             type="button"
