@@ -1,6 +1,6 @@
 import { defineQuery } from "next-sanity";
 
-export const PROJECTS_QUERY = defineQuery(`*[_type == "project" && defined(slug.current)] | order(coalesce(projectDate, _createdAt) desc)[0...3] {
+export const PROJECTS_QUERY = defineQuery(`*[_type == "project" && defined(slug.current)] | order(defined(projectDate) desc, projectDate desc, _createdAt desc)[0...3] {
   _id, 
   _type,
   _updatedAt,
@@ -17,7 +17,7 @@ export const PROJECTS_QUERY = defineQuery(`*[_type == "project" && defined(slug.
   button2Link
 }`);
 
-export const PROJECTS_PAGE_QUERY = defineQuery(`*[_type == "project" && defined(slug.current)] | order(coalesce(projectDate, _createdAt) desc) {
+export const PROJECTS_PAGE_QUERY = defineQuery(`*[_type == "project" && defined(slug.current)] | order(defined(projectDate) desc, projectDate desc, _createdAt desc) {
   _id, 
   _type,
   _updatedAt,
