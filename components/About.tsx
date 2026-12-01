@@ -53,7 +53,7 @@ const About = () => {
               When I&#39;m not at my keyboard, I&#39;m probably behind a camera. I also have an excessive number of pets, including a nearly 40-year-old three-toed box turtle. And if you&#39;re really curious, ask me about the band I used to be in—we may not have been the best, but we definitely had fun.
             </p>
             <p className="mb-6">
-              I&#39;m currently open to both contract and full-time opportunities — feel free to reach out!
+              These days you&#39;ll find me at Arcadium Technologies, building software for heavy-duty truck and equipment dealerships. I&#39;m always happy to connect with fellow developers — feel free to reach out!
             </p>
           </div>
 
