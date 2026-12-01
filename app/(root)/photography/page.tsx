@@ -6,8 +6,8 @@ import { client } from "@/sanity/lib/client";
 import { GALLERY_QUERY } from "@/sanity/lib/queries";
 import { shuffleArray } from "@/utils";
 
-// Re-fetch the gallery (and reshuffle it) at most once an hour.
-export const revalidate = 3600;
+// Re-fetch the gallery (and reshuffle it) at most every 5 minutes, so Studio edits show up quickly.
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: "Photography | Stephanie Thompson",
