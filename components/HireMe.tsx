@@ -1,4 +1,4 @@
-   import { ContactForm } from "./ContactForm"
+   import { FaEnvelope } from "react-icons/fa"
    
    const HireMe = () => {
      return (
@@ -23,7 +23,15 @@
                 </div>
               </div>
 
-            <ContactForm />
+            <div className="pt-8">
+              <a
+                href="mailto:steph@stephcodes.dev"
+                className="inline-flex items-center gap-3 rounded-md bg-accent px-6 py-3 text-lg font-medium text-black transition-colors hover:bg-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                <FaEnvelope aria-hidden="true" />
+                steph@stephcodes.dev
+              </a>
+            </div>
         </div>
     </section>
   )

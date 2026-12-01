@@ -13,9 +13,6 @@ export const ContactSection = () => {
         <div className="mt-6">
           <a href="mailto:steph@stephcodes.dev">steph@stephcodes.dev</a>
         </div>
-        <div className="mt-6">
-          <a href="tel:+18175219221">+1 817-521-9221</a>
-        </div>
         <div className="flex gap-8 my-auto mt-6">
         <a href="https://github.com/Rocklobster84" target="_blank"><FaGithub /></a>
 
