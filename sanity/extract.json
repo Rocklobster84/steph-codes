@@ -150,6 +150,10 @@
                     {
                       "type": "string",
                       "value": "cemeteries"
+                    },
+                    {
+                      "type": "string",
+                      "value": "misc"
                     }
                   ]
                 },
