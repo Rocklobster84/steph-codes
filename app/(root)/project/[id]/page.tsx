@@ -4,9 +4,8 @@ import { notFound } from 'next/navigation';
 import { formatDate } from '@/utils';
 import { Suspense } from 'react';
 import Skeleton from '@/components/ui/Skeleton';
-import { MyWorkType } from '@/components/MyWork';
+import ProjectCard, { MyWorkType } from '@/components/ProjectCard';
 import Markdown from 'react-markdown';
-import YouMayAlsoLike from '@/components/YouMayAlsoLike';
 import { getRandomItems } from '@/utils';
 
 export const experimental_ppr = true;
@@ -57,7 +56,7 @@ const Page = async ({ params }: { params: Promise<{ id: string }>}) => {
 
           <div className="mt-7 card_grid-sm">
             {randomWebsites.map((projectPost: MyWorkType, i: number) => (
-              <YouMayAlsoLike key={i} projectPost={projectPost} />
+              <ProjectCard key={i} projectPost={projectPost} />
           ))}
           </div>
         </div> 
