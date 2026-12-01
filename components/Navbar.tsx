@@ -12,8 +12,8 @@ export default function Navbar() {
     <header className="px-5 py-3 bg-neutral-900 shadow-md ">
       <nav className="px-10">
         <div className="h-8 items-center flex justify-between">
-          <div className="text-xl text-white font-bold px-5 uppercase"><Link href="/">Steph Codes</Link></div>
-          <div className="hidden sm:block">
+          <div className="text-xl text-white font-bold px-5 uppercase whitespace-nowrap"><Link href="/">Steph Codes</Link></div>
+          <div className="hidden lg:flex lg:items-center">
           <Link href="/">
             <span className="px-5">Home</span>
           </Link>
@@ -37,10 +37,10 @@ export default function Navbar() {
             />
           </Link>
           </div>
-          <button onClick={() => setIsOpen(!isOpen)} className="block sm:hidden px-4 text-2xl"><CiMenuBurger /></button>
+          <button onClick={() => setIsOpen(!isOpen)} className="block lg:hidden px-4 text-2xl" aria-label="Toggle menu" aria-expanded={isOpen}><CiMenuBurger /></button>
         </div>
 
-        <div className={`${ isOpen ? "block" : "hidden" } sm:hidden bg-neutral-900 space-y-2 pt-3 pb-3`}>
+        <div className={`${ isOpen ? "block" : "hidden" } lg:hidden bg-neutral-900 space-y-2 pt-3 pb-3`}>
           <Link href="/">
             <span className="px-5 text-lg text-white-600 block">Home</span>
           </Link>
@@ -54,7 +54,7 @@ export default function Navbar() {
             <span className="px-5 text-lg text-white-600 block">About</span>
           </Link>
           <Link href="/photography">
-            <span className="px-5">Photography</span>
+            <span className="px-5 text-lg text-white-600 block">Photography</span>
           </Link>
           <Link href="/#contact">
             <span className="px-5 text-lg text-white-600 block">Contact</span>

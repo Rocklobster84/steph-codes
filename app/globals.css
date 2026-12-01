@@ -11,11 +11,9 @@
   ;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
-
-@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;1,400;1,600&display=swap');
-
 @theme {
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-roboto-mono), ui-monospace, monospace;
   --color-dark: #11111;
   --color-light: #0F1213;
   --color-accent: #9F8F38;
@@ -86,18 +84,14 @@ body {
   color: var(--foreground);
   box-sizing: border-box;
 }
-h1 {
-  font-family: "Roboto Mono", monospace;
+h1,
+.titles {
+  font-family: var(--font-mono);
 }
 h2 {
-  font-family: 'Figtree', sans-serif;
   font-weight: 300;
 }
-.titles {
-  font-family: "Roboto Mono", monospace;
-}
 p {
-  font-family: 'Figtree', sans-serif;
   font-weight: 300;
 }
 ul {

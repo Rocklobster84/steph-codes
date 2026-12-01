@@ -11,11 +11,11 @@ export const Footer = () => {
       <div className="w-full border-[1px] border-white border-solid min-h-[1px] max-md:max-w-full" />
 
       <div className="flex flex-row items-center w-full justify-center">
-        <div className="w-1/2 md:w-1/3 flex justify-center md:justify-end mt-10 md:ml-10">
+        <div className="w-1/2 lg:w-1/3 flex justify-center lg:justify-end mt-10 lg:ml-10">
           <ContactSection />
         </div>
-        <div className="shrink-0 w-0.5 border-white border-solid border-[1px] h-[300px] md:mx-6" />
-        <div className="w-1/2 md:w-2/3 flex justify-center md:justify:start">
+        <div className="shrink-0 w-0.5 border-white border-solid border-[1px] h-[300px] lg:mx-6" />
+        <div className="w-1/2 lg:w-2/3 flex justify-center lg:justify-start px-4">
           <NavigationSection />
         </div>
       </div>

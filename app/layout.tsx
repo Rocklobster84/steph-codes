@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
-import { Montserrat, Figtree } from "next/font/google";
+import { Roboto_Mono, Figtree } from "next/font/google";
 import "./globals.css";
 import "easymde/dist/easymde.min.css"
 import Navbar from "@/components/Navbar"
 import Footer from "@/components/footer-elements/Footer"
 import { GoogleAnalytics, GoogleTagManager } from '@next/third-parties/google'
 
-const montserrat = Montserrat({
-  variable: "--font-montserrat-sans",
+const robotoMono = Roboto_Mono({
+  variable: "--font-roboto-mono",
   subsets: ["latin"],
 });
 
 const figtree = Figtree({
-  variable: "--font-figtree-sans",
+  variable: "--font-figtree",
   subsets: ["latin"],
 });
 
@@ -27,10 +27,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${montserrat.variable} ${figtree.variable} antialiased`}
-      >
+    <html lang="en" className={`${robotoMono.variable} ${figtree.variable}`}>
+      <body className="antialiased">
         <Navbar />
         {children}
         <Footer />
