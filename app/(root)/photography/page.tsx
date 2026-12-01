@@ -1,31 +1,43 @@
-"use client"
+import type { Metadata } from "next";
+import Intro from "@/components/Photography/Intro";
+import PhotoGallery, { GalleryImage } from "@/components/Photography/PhotoGallery";
+import SectionHeading from "@/components/SectionHeading";
+import { client } from "@/sanity/lib/client";
+import { GALLERY_QUERY } from "@/sanity/lib/queries";
+import { shuffleArray } from "@/utils";
 
-import Intro from '@/components/Photography/Intro'
-import PhotoGallery from '@/components/Photography/PhotoGallery'
+// Re-fetch the gallery (and reshuffle it) at most once an hour.
+export const revalidate = 3600;
 
+export const metadata: Metadata = {
+  title: "Photography | Stephanie Thompson",
+  description:
+    "Event, portrait, nature, and historic cemetery photography by Stephanie Thompson, from childhood Polaroids to a Nikon D850.",
+};
 
-type Gallery = {
-  _id: string
-  title: string
-  description?: string
-  images: {
-    asset: {
-      _id: string
-      url: string
-      metadata: {
-        lqip: string
-      }
-    }
-    alt?: string
-  }[]
+async function getGalleryImages(): Promise<GalleryImage[]> {
+  try {
+    const gallery = await client.fetch<{ images?: GalleryImage[] } | null>(GALLERY_QUERY);
+    const images = (gallery?.images ?? []).filter((image) => image?.asset?.url);
+    return shuffleArray(images);
+  } catch (error) {
+    console.error("Failed to load the photo gallery", error);
+    return [];
+  }
 }
 
-export default function Gallery() {
+export default async function PhotographyPage() {
+  const images = await getGalleryImages();
+
   return (
-  <>
-    <Intro/>
-    <PhotoGallery/>
-  </>
-  )
+    <>
+      <Intro />
+      <SectionHeading
+        title="Gallery"
+        subtitle="Tap or click any photo to see it full size."
+        className="mb-8"
+      />
+      <PhotoGallery images={images} />
+    </>
+  );
 }
-
