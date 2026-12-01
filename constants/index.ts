@@ -132,4 +132,5 @@
     { title: "Music", value: "music" },
     { title: "Pets", value: "pets" },
     { title: "Cemeteries", value: "cemeteries" },
+    { title: "Misc", value: "misc" },
   ]
